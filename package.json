@@ -1,17 +1,9 @@
 {
   "name": "profit-game",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "main": "server.js",
+  "description": "The Profit Game - Cloudflare Worker version",
   "scripts": {
-    "start": "node server.js"
-  },
-  "engines": {
-    "node": ">=18"
-  },
-  "dependencies": {
-    "express": "^4.21.2",
-    "qrcode": "^1.5.4",
-    "socket.io": "^4.8.1"
+    "deploy": "wrangler deploy"
   }
 }
